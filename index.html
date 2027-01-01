@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101827">
+    <title>sarmila | Workspace Pricing</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+
+    <header class="sarmila-header">
+        <div class="sarmila-container sarmila-brand">
+
+            <span class="sarmila-brand-icon" aria-hidden="true">
+                ▦
+            </span>
+
+            <span>
+                Workspace<span class="sarmila-accent">.</span>
+            </span>
+
+        </div>
+    </header>
+
+    <main id="sarmila-main" class="sarmila-container">
+
+        <section class="sarmila-pricing"
+                 aria-labelledby="sarmila-title">
+
+            <div class="sarmila-heading">
+
+                <h1 id="sarmila-title">Find the right plan.</h1>
+
+                <p>
+                    Choose what works for you, from individual
+                    projects to growing teams.
+                </p>
+
+            </div>
+
+            <div class="sarmila-billing">
+
+                <div class="sarmila-toggle"
+                     role="group"
+                     aria-label="Billing cycle">
+
+                    <button id="sarmila-monthly"
+                            class="sarmila-toggle-button sarmila-active"
+                            type="button"
+                            aria-pressed="true">
+                        Monthly
+                    </button>
+
+                    <button id="sarmila-yearly"
+                            class="sarmila-toggle-button"
+                            type="button"
+                            aria-pressed="false">
+                        Yearly
+                    </button>
+
+                </div>
+
+                <span class="sarmila-savings">
+                    Save 20% yearly
+                </span>
+
+            </div>
+
+            <div id="sarmila-plans" class="sarmila-plans">
+
+                <article class="sarmila-card"
+                         data-plan="Starter"
+                         aria-labelledby="sarmila-starter-title">
+
+                    <h2 id="sarmila-starter-title">Starter</h2>
+
+                    <p class="sarmila-description">
+                        For individuals getting started.
+                    </p>
+
+                    <div class="sarmila-price-row">
+
+                        <span class="sarmila-price"
+                              data-monthly="300"
+                              data-yearly="2880">
+                            ₹300
+                        </span>
+
+                        <span class="sarmila-unit">/ month</span>
+
+                    </div>
+
+                    <p class="sarmila-billing-detail">
+                        Billed monthly
+                    </p>
+
+                    <ul class="sarmila-features">
+
+                        <li>1 workspace</li>
+                        <li>1 team member</li>
+                        <li>Up to 10 projects</li>
+                        <li>2 GB storage</li>
+                        <li>Email support</li>
+
+                    </ul>
+
+                    <button class="sarmila-plan-button"
+                            type="button"
+                            aria-pressed="false">
+                        Choose Starter
+                    </button>
+
+                </article>
+
+                <article class="sarmila-card sarmila-popular"
+                         data-plan="Pro"
+                         aria-labelledby="sarmila-pro-title">
+
+                    <span class="sarmila-ribbon">
+                        Popular
+                    </span>
+
+                    <h2 id="sarmila-pro-title">Pro</h2>
+
+                    <p class="sarmila-description">
+                        For creators and small teams.
+                    </p>
+
+                    <div class="sarmila-price-row">
+
+                        <span class="sarmila-price"
+                              data-monthly="600"
+                              data-yearly="5760">
+                            ₹600
+                        </span>
+
+                        <span class="sarmila-unit">/ month</span>
+
+                    </div>
+
+                    <p class="sarmila-billing-detail">
+                        Billed monthly
+                    </p>
+
+                    <ul class="sarmila-features">
+
+                        <li>3 workspaces</li>
+                        <li>3 team members</li>
+                        <li>Unlimited projects</li>
+                        <li>10 GB storage</li>
+                        <li>Priority email support</li>
+
+                    </ul>
+
+                    <button class="sarmila-plan-button"
+                            type="button"
+                            aria-pressed="false">
+                        Choose Pro
+                    </button>
+
+                </article>
+
+                <article class="sarmila-card"
+                         data-plan="Team"
+                         aria-labelledby="sarmila-team-title">
+
+                    <span class="sarmila-ribbon sarmila-value-ribbon">
+                        Best Value
+                    </span>
+
+                    <h2 id="sarmila-team-title">Team</h2>
+
+                    <p class="sarmila-description">
+                        For growing collaborative teams.
+                    </p>
+
+                    <div class="sarmila-price-row">
+
+                        <span class="sarmila-price"
+                              data-monthly="1200"
+                              data-yearly="11520">
+                            ₹1,200
+                        </span>
+
+                        <span class="sarmila-unit">/ month</span>
+
+                    </div>
+
+                    <p class="sarmila-billing-detail">
+                        Billed monthly
+                    </p>
+
+                    <ul class="sarmila-features">
+
+                        <li>10 workspaces</li>
+                        <li>10 team members</li>
+                        <li>Unlimited projects</li>
+                        <li>50 GB storage</li>
+                        <li>Dedicated team support</li>
+
+                    </ul>
+
+                    <button class="sarmila-plan-button"
+                            type="button"
+                            aria-pressed="false">
+                        Choose Team
+                    </button>
+
+                </article>
+
+            </div>
+
+            <p id="sarmila-selection"
+               class="sarmila-selection"
+               role="status"
+               aria-live="polite">
+
+                Select a plan to preview your choice.
+
+            </p>
+
+            <p class="sarmila-demo-note">
+                Illustrative prices for a demo project.
+                No payment is collected.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer class="sarmila-footer">
+
+        <div class="sarmila-container">
+            Built by Sarmila Maity
+        </div>
+
+    </footer>
+
+</body>
+</html>  
